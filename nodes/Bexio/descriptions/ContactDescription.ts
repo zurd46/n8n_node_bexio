@@ -274,6 +274,17 @@ export const contactFields: INodeProperties[] = [
 				description: 'Additional notes about the contact',
 			},
 			{
+				displayName: 'Salutation Form',
+				name: 'salutation_form',
+				type: 'options',
+				options: [
+					{ name: 'Sie', value: 0 },
+					{ name: 'Du', value: 1 },
+				],
+				default: 0,
+				description: 'Formal ("Sie") or informal ("Du") form of address',
+			},
+			{
 				displayName: 'Salutation Name or ID',
 				name: 'salutation_id',
 				type: 'options',
